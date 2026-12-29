@@ -1,0 +1,166 @@
+
+/* GENEL SAYFA TASARIMI */
+body {
+    background-color: #f5f1e8;
+    font-family: Georgia;
+    color: #333;
+    text-align: center;
+}
+
+/* ÜST BAŞLIK */
+#baslik {
+    background-color: #183b32;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ANA BAŞLIKLAR */
+h1 {
+    color: #d6b66b;
+    font-size: 36px;
+    text-align: center;
+    border: 2px solid #d6b66b;
+    padding: 10px;
+}
+
+h2 {
+    color: #183b32;
+    text-align: center;
+}
+
+/* GÖVDE */
+#govde {
+    text-align: center;
+    padding: 20px;
+}
+
+/* PARAGRAFLAR */
+p {
+    color: #333;
+    text-indent: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* MENÜ VE SAYFA BAĞLANTILARI */
+a {
+    color: white;
+    background-color: #183b32;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin: 8px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #c5a45c;
+    color: black;
+}
+
+/* RESİMLER */
+img {
+    display: block;
+    margin: 15px auto;
+    object-fit: cover;
+}
+
+/* ÜRÜN TABLOSU */
+table {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+th {
+    background-color: #183b32;
+    color: #d6b66b;
+    padding: 15px;
+    border: 1px solid #333;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* ZEBRA TABLO */
+tr:nth-child(even) {
+    background-color: #eee2c5;
+}
+
+/* FARE ÜZERİNE GELİNCE */
+tr:hover {
+    background-color: #c5a45c;
+}
+
+/* MARKET FOTOĞRAF GALERİSİ */
+#fotograflar {
+    text-align: center;
+}
+
+#fotograflar img {
+    display: inline-block;
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    border: 2px solid #183b32;
+    object-fit: cover;
+}
+
+/* AŞKIN YAVAŞ TEŞEKKÜR BÖLÜMÜ */
+#tesekkur {
+    background-color: lightpink;
+    text-align: center;
+    width: 70%;
+    margin: 20px auto;
+    padding: 25px;
+    border: 2px solid purple;
+    border-radius: 10px;
+}
+
+#tesekkur img {
+    display: block;
+    margin: 15px auto;
+    border: 2px solid black;
+}
+
+
+#instagram {
+    background-color: #183b32;
+    width: 350px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid #d6b66b;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#instagram p {
+    text-align: center;
+    text-indent: 0;
+    margin: 15px;
+    color: white;
+}
+
+#instagram a {
+    color: #d6b66b;
+    background-color: transparent;
+    display: inline-block;
+    text-decoration: none;
+    padding: 5px;
+    margin: 0;
+}
+
+#instagram a:hover {
+    color: white;
+    background-color: #c5a45c;
+}
+
+}
+
